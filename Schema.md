@@ -12,6 +12,8 @@
 | `created at`      | datetime  | not null                  |
 | `updated at`      | datetime  | not null                  |
 
+* //artists are special kinds of users!
+
 ### `playlists`
 
 | column name   | data type | details           |
