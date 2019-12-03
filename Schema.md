@@ -33,6 +33,25 @@
 
 * Joins table connecting playlist to songs
 
+### `likes`
+
+| column name        | data type | details           |
+|--------------------|-----------|-------------------|
+| `id`                 | integer   | primary key       |
+| `user id`         | integer    | not null, indexed, foreign key |
+| `song id` | integer    | not null, indexed, foreign key |
+
+* TODO: Refactor to make 'likeable' polymorphism
+
+### `follows`
+
+| column name        | data type | details           |
+|--------------------|-----------|-------------------|
+| `id`                 | integer   | primary key       |
+| `user id`         | integer    | not null, indexed, foreign key |
+| `artist id` | integer    | not null, indexed, foreign key |
+
+
 ### `albums`
 
 | column name        | data type | details           |
