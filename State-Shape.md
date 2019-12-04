@@ -67,6 +67,18 @@
         name: 'Noise rock only',
         userId: 4
       }
+    },
+    playlist-songs: {
+      1: {
+        id: 1,
+        playlist-id: 10,
+        song-id: 2
+      },
+      2: {
+        id: 2,
+        playlist-id: 10,
+        song-id: 3
+      }
     }
   },
   ui: {
