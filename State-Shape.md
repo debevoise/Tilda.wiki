@@ -1,4 +1,4 @@
-````javascript
+```json
 {
   entities: {
     songs: {
@@ -80,4 +80,4 @@
     currentUserId: 1
   }
 }
-````
+```
