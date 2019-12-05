@@ -25,12 +25,12 @@
 
 ### `artists`
 * `GET /api/artists/:id`
+* `POST /api/artists`
 
 ### `albums`
 * `GET /api/albums/:id`
-
-### `artists`
-* `GET /api/artists/:id`
+* `POST /api/albums/`
 
 ### `tracks`
 * `GET /api/tracks/:id` - Response of track's album
+* `POST /api/tracks`
