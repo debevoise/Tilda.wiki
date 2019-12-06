@@ -1,3 +1,5 @@
+Do I need a state for User Media Controls?
+
 ```javascript
 {
   entities: {
