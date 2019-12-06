@@ -12,7 +12,15 @@
 | `created at`      | datetime  | not null                  |
 | `updated at`      | datetime  | not null                  |
 
-* artists are special kinds of users!
+### `artist memberships`
+
+|   column name   | data type | details                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | primary key               |
+| `artist id`        | integer   | not null, indexed |
+| `user id`           | integer    | not null, unique, indexed |
+| `created at`      | datetime  | not null                  |
+| `updated at`      | datetime  | not null                  |
 
 ### `playlists`
 
@@ -23,7 +31,7 @@
 | `description`   | text      |                   |
 | `user id`       | integer   | not null, indexed, foreign key |
 
-### `playlist-songs`
+### `playlist songs`
 
 | column name        | data type | details           |
 |--------------------|-----------|-------------------|
