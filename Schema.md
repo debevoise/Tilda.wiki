@@ -22,6 +22,8 @@
 | `created at`      | datetime  | not null                  |
 | `updated at`      | datetime  | not null                  |
 
+Do I just make users artists through artist membership?? Not even have an artist table?
+
 ### `playlists`
 
 | column name   | data type | details           |
