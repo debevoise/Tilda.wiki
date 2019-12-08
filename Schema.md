@@ -5,7 +5,7 @@
 |   column name   | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | primary key               |
-| `name`        | string    | not null |
+| `username`        | string    | not null |
 | `email`           | string    | not null, unique, indexed |
 | `session token`   | string    | not null, unique, indexed |
 | `password digest` | string    | not null                  |
