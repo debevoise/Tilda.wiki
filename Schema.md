@@ -14,6 +14,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+
+## User related data
+
 ### `playlists`
 
 | column name   | data type | details           |
@@ -57,6 +60,8 @@
 | `artist_id` | integer    | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+## Music
 
 ### `artists`
 
