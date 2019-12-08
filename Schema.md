@@ -35,7 +35,6 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* Joins table connecting playlist to songs
 
 ### `likeable`
 
@@ -48,7 +47,6 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* TODO: Refactor to make 'likeable' polymorphism
 
 ### `follows`
 
