@@ -1,13 +1,13 @@
-Do I need a state for User Media Controls?
 
-```javascript
 {
   entities: {
     songs: {
       1: {
         title: 'Walkie Talkie',
         audioUrl: 'www.audio.com/111',
-        albumId: 3
+        albumId: 3,
+        artistId: 1
+         
       },
       2: {
         title: 'Blue Orchid',
@@ -25,29 +25,35 @@ Do I need a state for User Media Controls?
         id: 1,
         name: 'Get Behind Me Satan'
         artworkUrl: 'www.foo.bar/112233',
-        artistId: 123
+        artistId: 123,
+        songIds: [1, 2, 3]
       },
       2: {
         id: 2,
         name: 'Shadow Expert',
         artworkUrl: 'www.foo.bar/445566',
-        artistId: 456
+        artistId: 456,
+        songIds: [4, 5, 6]
       },
       3: {
         id: 3,
         name: 'Rock Island',
         artworkUrl: 'www.foo.bar/123456',
-        artistId: 456
+        artistId: 456,
+        songIds = [6, 8],
       },
     },
     artists: {
       123: {
         id: 123,
-        name: 'White Stripes'
+        name: 'White Stripes',
+        albumIds = [6, 7, 9],
+        songIds = [2, 5, 18]
       },
       456: {
         id: 456,
-        name: 'Palm'
+        name: 'Palm',
+        songIds = [12, 51, 128]
       }
     },
     users: {
