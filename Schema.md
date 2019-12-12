@@ -22,8 +22,7 @@
 | column name   | data type | details           |
 |---------------|-----------|-------------------|
 | `id`            | integer   | primary key       |
-| `playlist_name` | string    | not null, indexed |
-| `description`   | text      |                   |
+| `name` | string    | not null, indexed |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
