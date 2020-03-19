@@ -94,17 +94,3 @@
 | `updated_at`      | datetime  | not null                  |
 
 
-## Bonus
-
-### `artist memberships` 
-
-|   column name   | data type | details                   |
-|-----------------|-----------|---------------------------|
-| `id`              | integer   | primary key               |
-| `artist_id`        | integer   | not null, indexed |
-| `user_id`           | integer    | not null, unique, indexed |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-
-
-
